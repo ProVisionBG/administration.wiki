@@ -1,1 +1,5 @@
-# Welcome to the administration wiki!
+# Welcome to the `provision/administration` wiki!
+
+* [Installation](/ProVisionBG/administration/wiki/Installation)
+
+
