@@ -1,5 +1,5 @@
-* Home
+* [Home](Home)
 * [Installation](Installation)
-* Configuration
-* Updates
-* Modules
+* [Configuration](Configuration)
+* [Updates](Updates)
+* [Modules](Modules)
