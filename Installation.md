@@ -10,6 +10,6 @@ Once this operation is complete, simply add the service provider classes to your
 
 Publish package assets
 
-    php artisan vendor:publish --tag=public --force
+    php artisan vendor:publish --provider="ProVision\Administration\Providers\AdministrationServiceProvider"
 
 And that's it! Start building out some awesome websites!
