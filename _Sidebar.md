@@ -1,5 +1,5 @@
 * Home
-* Installation
+* [Installation](Installation)
 * Configuration
 * Updates
 * Modules
