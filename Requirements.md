@@ -1,1 +1,3 @@
 # Requirements
+
+* laravel >= 5
