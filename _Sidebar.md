@@ -4,4 +4,4 @@
 * [Configuration](Configuration)
 * [Updates](Updates)
 * [Modules](Modules)
-* [Artisan commands](Commands)
+* [Artisan commands](Artisan commands)
