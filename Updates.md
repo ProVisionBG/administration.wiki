@@ -1,6 +1,6 @@
 Republish all tags and overwrite with --force:
 
-`php artisan vendor:publish --force --provider="ProVision\Administration\Providers\AdministrationServiceProvider"`
+`php artisan vendor:publish --provider="ProVision\Administration\Providers\AdministrationServiceProvider"`
 
 available tags:
 
