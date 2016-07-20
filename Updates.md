@@ -1,6 +1,6 @@
 Republish all tags and overwrite with --force:
 
-`php artisan vendor:publish --provider="ProVision\Administration\Providers\AdministrationServiceProvider"`
+`php artisan vendor:publish --tag=views --tag=public --tag=lang --tag=migrations --force  --provider="ProVision\Administration\Providers\AdministrationServiceProvider"`
 
 available tags:
 
@@ -11,5 +11,3 @@ available tags:
 `--tag=lang` - resources/lang
 
 `--tag=migrations` - database/migrations
-
-`--tag=seeds` - database/seeds
