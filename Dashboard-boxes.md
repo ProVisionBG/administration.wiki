@@ -35,3 +35,21 @@ All boxes methods:
     $box = new \ProVision\Administration\Dashboard\HtmlBox();
     $box->setHtml('your html code here');
     \Dashboard::add($box);
+
+## Box development
+
+create class where you want and **extends DashboardBox**: 
+
+    class YourBox extends DashboardBox {
+    }
+
+Implement **render** method who will return box html code:
+
+    public function render() {
+        return '<div class="' . $this->boxClass . '">your box content here</div>';
+    }
+
+Add your box in dashboard:
+
+    $box = new classNamespace\YourBox();
+    \Dashboard::add($box);
