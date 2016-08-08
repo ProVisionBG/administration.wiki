@@ -4,5 +4,5 @@
 * [Configuration](Configuration)
 * [Updates](Updates)
 * [Modules](Modules)
-* [Dashboard boxes](Dashboards)
+* [Dashboard boxes](Dashboard boxes)
 * [Artisan commands](Artisan commands)
