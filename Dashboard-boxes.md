@@ -21,13 +21,34 @@ All boxes methods:
 
 ### Info box
 
+Preview: 
+
 ![info box](http://veneliniliev.com/provision-administration/images/infobox.png)
+
+Code:
 
     $box = new \ProVision\Administration\Dashboard\InfoBox();
     $box->setTitle('Info box');
     $box->setValue('90%');
     $box->setIconBoxBackgroundClass('bg-red');
     $box->setIconClass('fa-american-sign-language-interpreting');
+    \Dashboard::add($box);
+
+### Link box
+
+Preview: 
+
+![info box](http://veneliniliev.com/provision-administration/images/linkbox.png)
+
+Code:
+
+    $box = new \ProVision\Administration\Dashboard\LinkBox();
+    $box->setTitle('New orders');
+    $box->setValue('5');
+    $box->setBoxBackgroundClass('bg-aqua');
+    $box->setIconClass('fa-shopping-basket');
+    $box->setLink(route('provision.administration.index'));
+    $box->setLinkText('View new orders');
     \Dashboard::add($box);
 
 ### Html box
