@@ -12,4 +12,8 @@ Publish package assets
 
     php artisan vendor:publish --provider="ProVision\Administration\Providers\AdministrationServiceProvider"
 
+Run migrations
+
+    php artisan admin:admin
+
 And that's it! Start building out some awesome websites!
