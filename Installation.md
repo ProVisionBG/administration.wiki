@@ -14,6 +14,6 @@ Publish package assets
 
 Run migrations
 
-    php artisan admin:admin
+    php artisan admin:migrate
 
 And that's it! Start building out some awesome websites!
