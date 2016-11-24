@@ -47,8 +47,7 @@ Code:
     $box->setValue('5');
     $box->setBoxBackgroundClass('bg-aqua');
     $box->setIconClass('fa-shopping-basket');
-    $box->setLink(route('provision.administration.index'));
-    $box->setLinkText('View new orders');
+    $box->setLink('View new orders', route('provision.administration.index'));
     \Dashboard::add($box);
 
 ### Html box
