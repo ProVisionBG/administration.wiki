@@ -17,9 +17,3 @@ Run migrations
     php artisan admin:migrate
 
 And that's it! Start building out some awesome websites!
-
-# Additional packages
-
-## Revisionable (https://github.com/VentureCraft/revisionable)
-
-`php artisan migrate --path=vendor/venturecraft/revisionable/src/migrations`
