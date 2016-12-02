@@ -18,7 +18,7 @@ Run migrations
 
 And that's it! Start building out some awesome websites!
 
-# Aditional packages
+# Additional packages
 
 ## Revisionable (https://github.com/VentureCraft/revisionable)
 
